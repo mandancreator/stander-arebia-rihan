@@ -2,7 +2,7 @@ import React from 'react';
 import logo from '../Verification/assets/img/logo1.webp';
 import Saudi_Vision_2030 from '../Verification/assets/img/Saudi_Vision_2030.webp';
 import './Header.css';
-import { FaEnvelope, FaPhone, FaBars } from 'react-icons/fa';
+
 import { useNavigate } from 'react-router-dom';
 import bradcrumb from './assets/bradcrumb.svg'
 const Header = () => {
