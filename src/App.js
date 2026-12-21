@@ -1,13 +1,9 @@
 import React from 'react';
-import { BrowserRouter as Router, Routes, Route, Link } from 'react-router-dom';
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import VerificationComp from './Verification/VerificationComp';
 import Contact from './Contact/Contact';
 import Home from './Home/Home';
-import MenuGride from './components/MenuGride';
-import Services from './Services/Services';
-import About from './About/About';
-import Accreditations from './Accreditations/Accreditations';
-import Feedback from './Feedback/Feedback';
+
 
 
 function App() {
