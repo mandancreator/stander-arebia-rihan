@@ -1,0 +1,299 @@
+.inspection-container {
+  padding: 40px 20px;
+  background-color: #F8F8F8;
+  text-align: center;
+}
+
+.inspection-header {
+  margin-bottom: 40px;
+}
+
+.inspection-title {
+  font-size: 28px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.inspection-subtitle {
+  font-size: 20px;
+  color: #888;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 10px;
+  justify-items: center;
+  margin-bottom:7%;
+    margin-top: 3%;
+   padding: 1%;
+     
+
+}
+
+.service-card-home {
+  background-color: #005b94;
+
+  margin-bottom: 10vh;
+  width: 42vh;
+  border-radius: 30px 0 80px 0;
+  color: white;
+  font-family: Arial, sans-serif;
+  overflow: visible; /* Allow overlap */
+  position: relative; /* Make child elements use this as reference */
+  padding-top: 120px; /* Give space for the overlapping header */
+}
+.service-card-home:hover {
+  background-color: white;
+   /* border: 1px solid #ccc; */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  margin-bottom: 10vh;
+  width: 42vh;
+  border-radius: 30px 0 80px 0;
+  color: white;
+  font-family: Arial, sans-serif;
+  overflow: visible; /* Allow overlap */
+  position: relative; /* Make child elements use this as reference */
+  padding-top: 120px; /* Give space for the overlapping header */
+}
+
+.service-header {
+  background-color: #4a4a4a;
+  padding: 40px 50px;
+  border-bottom-left-radius: 30px;
+  border-top-right-radius: 20px;
+  width: 80%;
+  margin: 0 auto;
+  font-weight: 100px;
+  font-size: 20px;
+  line-height: 1.6;
+  white-space: pre-line;
+
+  position: absolute;
+  top: -40px; /* Shift it upward */
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+}
+
+
+.service-image-wrapper {
+  margin: 20px 0px;
+  display: flex;
+  justify-content: center;
+ align-items: center;
+ margin-top: 23%;
+ /* margin-bottom: 10vh; */
+
+}
+
+.service-image {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid white;
+}
+.services-subtitle{
+  font-size: 16px;
+  color: #0C598F;
+  font-weight:normal;
+  margin-top: 6%;
+  margin-bottom: 4vh;
+}
+.services-title{
+  font-size: 46px;
+  color: #0C598F;
+}
+.services-container{
+  background-color: #F8F8F8;
+ margin-top: 5%;
+  padding: 40px;
+}
+.see-all-btn {
+  background-color: #0066b2;
+  color: white;
+  padding: 18px 24px;
+  font-size: 16px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: bold;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  transition: background 0.3s ease;
+  margin-bottom: 8%;
+  /* height: 10vh; */
+  
+}
+
+.see-all-btn:hover {
+  background-color: #525353;
+}
+
+.arrow {
+  /* font-size: 18px; */
+}
+/* Variant Backgrounds for Cards */
+.blue-card {
+  background-color: #005b94;
+}
+
+.gray-card {
+  background-color: #4a4a4a;
+}
+
+/* Variant Backgrounds for Headers */
+.gray-header {
+  background-color: #4a4a4a;
+}
+
+.blue-header {
+  background-color: #005b94;
+}
+@media (max-width: 768px) {
+  .services-container {
+    padding: 20px;
+    margin-top: 10%;
+  }
+
+  .services-title {
+    font-size: 28px;
+    /* text-align: center;
+     */
+
+    text-align: start;
+    margin-bottom: 10%;
+
+  }
+
+  .services-subtitle {
+    font-size: 14px;
+  margin-bottom: 1vh;
+
+    text-align: start;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+    gap: 50px;
+  }
+
+  .service-card {
+    width: 90%;
+    max-width: 350px;
+    margin: 0 auto;
+    padding-top: 130px; /* adjusted for larger header */
+  }
+
+  .service-header {
+    font-size: 18px;
+    width: 95%;
+    padding: 5vh 36px;
+    top: -40px;
+  }
+
+  .service-image {
+    width: 300px;     /* 🔼 Increased from 180px */
+    height: 300px;    /* 🔼 Increased from 180px */
+  }
+
+  .see-all-btn {
+    padding: 14px 20px;
+    font-size: 14px;
+    margin-top: 30px;
+  }
+
+  
+.service-card-home {
+  /* background-color: #005b94; */
+
+  margin-bottom: 2vh;
+  width: 40vh;
+  border-radius: 30px 0 30px 0;
+  color: white;
+  font-family: Arial, sans-serif;
+  overflow: visible; /* Allow overlap */
+  position: relative; /* Make child elements use this as reference */
+  padding-top: 120px; /* Give space for the overlapping header */
+}
+
+.service-header {
+  /* background-color: #4a4a4a; */
+  padding: 40px 50px;
+  border-bottom-left-radius: 30px;
+  border-top-right-radius: 20px;
+  width: 90%;
+  margin: 0 auto;
+  font-weight: 100px;
+  font-size: 20px;
+  line-height: 1.6;
+  white-space: pre-line;
+
+  position: absolute;
+  top: -40px; /* Shift it upward */
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+}
+.service-card-home:hover {
+  /* background-color: white; */
+   /* border: 1px solid #ccc; */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  margin-bottom: 10vh;
+  width: 40vh;
+  border-radius: 30px 0 30px 0;
+  color: white;
+  font-family: Arial, sans-serif;
+  overflow: visible; /* Allow overlap */
+  position: relative; /* Make child elements use this as reference */
+  padding-top: 120px; /* Give space for the overlapping header */
+}
+.services-header{
+  /* background-color: yellowgreen; */
+  /* text-align: start; */
+  text-align: start;
+ /* width: 100vh; */
+}
+.service-image-wrapper {
+  margin: 20px 0px;
+  display: flex;
+  justify-content: center;
+ align-items: center;
+ /* margin-top: 23%; */
+ margin-bottom: 10vh;
+
+}
+}
+/* --- Your existing CSS here --- */
+
+/* Fade + slide animation for cards */
+@keyframes fadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(40px) scale(0.95);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-card {
+  opacity: 0;
+  animation: fadeUp 0.7s ease-out forwards;
+}
+
+/* Hover animation for interactivity */
+.service-card-home:hover {
+  transform: translateY(-10px) scale(1.03);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* Ensure images also pop slightly on hover */
+.service-card-home:hover .service-image {
+  transform: scale(1.05);
+  transition: transform 0.3s ease;
+}
