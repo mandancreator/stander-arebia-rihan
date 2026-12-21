@@ -1,14 +1,8 @@
 import React, { useState } from 'react';
-import ReCAPTCHA from 'react-google-recaptcha';
 import './Form.css';
 
 const Form = () => {
-  const [captchaValue, setCaptchaValue] = useState(null);
   const [checked, setChecked] = useState(false);
-  const handleRecaptchaChange = (value) => {
-    console.log("Captcha value:", value);
-    setCaptchaValue(value);
-  };
 
   return (
     <div className="contact-page">
@@ -19,21 +13,24 @@ const Form = () => {
           <input type="text" placeholder="Phone" />
           <textarea placeholder="Write Us" rows="5" />
 
-          <div style={{
-            display: 'flex',
-            justifyContent: 'space-between',
-            alignItems: 'center',
-            border: '1px solid #ccc',
-            borderRadius: '4px',
-            padding: '10px 15px',
-            backgroundColor: '#f9f9f9',
-            maxWidth: '300px',
-            boxShadow: '0 0 3px rgba(0,0,0,0.1)',
-            fontFamily: 'Arial, sans-serif',
-            height: 90, marginBottom: 30
-          }}>
+          <div
+            style={{
+              display: 'flex',
+              justifyContent: 'space-between',
+              alignItems: 'center',
+              border: '1px solid #ccc',
+              borderRadius: '4px',
+              padding: '10px 15px',
+              backgroundColor: '#f9f9f9',
+              maxWidth: '300px',
+              boxShadow: '0 0 3px rgba(0,0,0,0.1)',
+              fontFamily: 'Arial, sans-serif',
+              height: 90,
+              marginBottom: 30,
+            }}
+          >
             {/* Left Section */}
-            <div style={{ display: 'flex', alignItems: 'center', }}>
+            <div style={{ display: 'flex', alignItems: 'center' }}>
               <input
                 type="checkbox"
                 checked={checked}
@@ -52,21 +49,32 @@ const Form = () => {
               />
               <div>reCAPTCHA</div>
               <div>
-                <a href="#" style={{ color: '#777', textDecoration: 'underline', marginRight: 4 }}>Privacy</a>
-                <a href="#" style={{ color: '#777', textDecoration: 'underline' }}>Terms</a>
+                <a
+                  href="https://policies.google.com/privacy"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{ color: '#777', textDecoration: 'underline', marginRight: 4 }}
+                >
+                  Privacy
+                </a>
+                <a
+                  href="https://policies.google.com/terms"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{ color: '#777', textDecoration: 'underline' }}
+                >
+                  Terms
+                </a>
               </div>
             </div>
           </div>
 
-
-          <button className="send-btn">
-            Send Message
-          </button>
+          <button className="send-btn">Send Message</button>
         </div>
 
         <div className="contact-text">
           <div className="contact-text-size">
-            <p className="intro">// CALL US, WRITE US, OR KNOCK ON OUR DOOR</p>
+            <p className="intro">{'// CALL US, WRITE US, OR KNOCK ON OUR DOOR'}</p>
             <h3>We Would Be Happy </h3>
             <h3>To Meet You And Learn </h3>
             <h3>All About Your</h3>
@@ -80,12 +88,21 @@ const Form = () => {
 
       <div className="info-boxes">
         <div className="info-box">
-                  <div style={{ width: '23%', height: 70, borderRadius: 40,marginBottom:20, 
-                  backgroundColor: 'white', 
-                    display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-          <i className="fas fa-map-marker-alt" style={{ color: '#004a98',fontSize:25 }}></i>
+          <div
+            style={{
+              width: '23%',
+              height: 70,
+              borderRadius: 40,
+              marginBottom: 20,
+              backgroundColor: 'white',
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+            }}
+          >
+            <i className="fas fa-map-marker-alt" style={{ color: '#004a98', fontSize: 25 }}></i>
           </div>
-          <h3 className='give-us-text'>We're On The Map</h3>
+          <h3 className="give-us-text">We're On The Map</h3>
           <p>
             P.O. Box 10353, Al Jubail 31961,
             <br />
@@ -96,10 +113,21 @@ const Form = () => {
         </div>
 
         <div className="info-box">
-          <div style={{ width: '23%', height: 70, borderRadius: 40,marginBottom:20, backgroundColor: 'white', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-            <i className="fas fa-phone"  style={{ color: '#004a98',fontSize:25 }}></i>
+          <div
+            style={{
+              width: '23%',
+              height: 70,
+              borderRadius: 40,
+              marginBottom: 20,
+              backgroundColor: 'white',
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+            }}
+          >
+            <i className="fas fa-phone" style={{ color: '#004a98', fontSize: 25 }}></i>
           </div>
-          <h3 className='give-us-text'>Give Us A Call</h3>
+          <h3 className="give-us-text">Give Us A Call</h3>
           <p>
             +966-13-3670801
             <br />
@@ -108,14 +136,21 @@ const Form = () => {
         </div>
 
         <div className="info-box">
-         
-     
-
-
-             <div style={{ width: '23%', height: 70, borderRadius: 40,marginBottom:20, backgroundColor: 'white', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-             <i className="fas fa-envelope" style={{ color: '#004a98',fontSize:25 }}></i>
+          <div
+            style={{
+              width: '23%',
+              height: 70,
+              borderRadius: 40,
+              marginBottom: 20,
+              backgroundColor: 'white',
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+            }}
+          >
+            <i className="fas fa-envelope" style={{ color: '#004a98', fontSize: 25 }}></i>
           </div>
-          <h3 className='give-us-text'>Write Us</h3>
+          <h3 className="give-us-text">Write Us</h3>
           <p>
             info@standardarabia.com
             <br />
